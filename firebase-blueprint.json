@@ -1,0 +1,51 @@
+{
+  "entities": {
+    "users": {
+      "title": "User",
+      "description": "Registered user accounts in DEVspawn",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "User ID (matches Firebase Auth UID)" },
+        "name": { "type": "string", "description": "Full name of the user" },
+        "email": { "type": "string", "description": "Email address of the user" },
+        "createdAt": { "type": "string", "description": "ISO timestamp of account creation" },
+        "updatedAt": { "type": "string", "description": "ISO timestamp of last update" }
+      },
+      "required": ["id", "name", "email"]
+    },
+    "candidates": {
+      "title": "Candidate Profile",
+      "description": "Candidate job applications and profiles submitted to DEVspawn",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Candidate application reference ID" },
+        "userId": { "type": "string", "description": "Creator user UID" },
+        "fullName": { "type": "string", "description": "Candidate full name" },
+        "email": { "type": "string", "description": "Candidate contact email" },
+        "phone": { "type": "string", "description": "Candidate phone number and location" },
+        "role": { "type": "string", "description": "Applied target role" },
+        "experience": { "type": "string", "description": "Years / level of experience" },
+        "salaryExpectation": { "type": "string", "description": "Annual salary expectation" },
+        "photoUrl": { "type": "string", "description": "Profile avatar or headshot photo URL" },
+        "age": { "type": "string", "description": "Candidate age" },
+        "gender": { "type": "string", "description": "Candidate gender" },
+        "qualification": { "type": "string", "description": "Degree or highest qualification" },
+        "projectFiles": {
+          "type": "array",
+          "description": "List of project files attached",
+          "items": { "type": "object" }
+        },
+        "portfolioUrl": { "type": "string", "description": "Portfolio link" },
+        "githubUrl": { "type": "string", "description": "GitHub profile link" },
+        "coverNote": { "type": "string", "description": "Candidate cover note" },
+        "resumeFileName": { "type": "string", "description": "Resume file name" },
+        "appliedAt": { "type": "string", "description": "Date application submitted" },
+        "avatarColor": { "type": "string", "description": "Avatar badge color" },
+        "isOpenToWork": { "type": "boolean", "description": "Open to work status flag" },
+        "createdAt": { "type": "string", "description": "Creation timestamp" },
+        "updatedAt": { "type": "string", "description": "Update timestamp" }
+      },
+      "required": ["id", "fullName", "email", "role"]
+    }
+  }
+}

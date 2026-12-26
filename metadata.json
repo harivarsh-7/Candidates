@@ -1,0 +1,6 @@
+{
+  "name": "DEVspawn",
+  "description": "Developer platform and candidate hiring portal featuring interactive application submissions and authentic LinkedIn-style candidate profile presentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
